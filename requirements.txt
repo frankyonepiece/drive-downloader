@@ -1,0 +1,5 @@
+requests>=2.25.1
+google-auth>=1.30.0
+google-auth-oauthlib>=0.4.1
+google-api-python-client>=2.0.0
+pysqlite3>=0.4.6
